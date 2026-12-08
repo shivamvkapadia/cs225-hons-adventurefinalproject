@@ -1,6 +1,6 @@
 # CS 225 Honors Adventure Project
 
-**Name:** Shivam Kapadia
+**Name:** Shivam Vipul Kapadia
 **NetID:** svk7
 **UIN:** 657499458
 
